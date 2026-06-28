@@ -1,0 +1,1 @@
+function a(t){const n=t.replace("#",""),r=parseInt(n.substring(0,2),16),s=parseInt(n.substring(2,4),16),o=parseInt(n.substring(4,6),16);return .299*r+.587*s+.114*o>186?"#000000":"#FFFFFF"}function e(t){if(t===0)return"—";const n=Math.floor(t/60),r=t%60;return r>0?`${n}h ${r}m`:`${n}h`}export{e as f,a as g};

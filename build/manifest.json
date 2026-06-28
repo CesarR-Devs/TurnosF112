@@ -1,0 +1,198 @@
+{
+  "_AppShell-BmhaVPb5.js": {
+    "file": "assets/AppShell-BmhaVPb5.js",
+    "name": "AppShell",
+    "imports": [
+      "resources/js/app.tsx",
+      "_colorRegistry-AuEaL-NC.js"
+    ]
+  },
+  "_ConfirmModal-DpHzx75l.js": {
+    "file": "assets/ConfirmModal-DpHzx75l.js",
+    "name": "ConfirmModal",
+    "imports": [
+      "resources/js/app.tsx"
+    ]
+  },
+  "_FilterBar-O9oWM0K-.js": {
+    "file": "assets/FilterBar-O9oWM0K-.js",
+    "name": "FilterBar",
+    "imports": [
+      "resources/js/app.tsx"
+    ]
+  },
+  "_StaffShell-DlID7_I1.js": {
+    "file": "assets/StaffShell-DlID7_I1.js",
+    "name": "StaffShell",
+    "imports": [
+      "resources/js/app.tsx",
+      "_colorRegistry-AuEaL-NC.js"
+    ]
+  },
+  "_colorRegistry-AuEaL-NC.js": {
+    "file": "assets/colorRegistry-AuEaL-NC.js",
+    "name": "colorRegistry",
+    "imports": [
+      "resources/js/app.tsx"
+    ]
+  },
+  "_contrast-ktDPPnPy.js": {
+    "file": "assets/contrast-ktDPPnPy.js",
+    "name": "contrast"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-C5NLru45.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/Pages/Auth/Login.tsx": {
+    "file": "assets/Login-8l4NAb4R.js",
+    "name": "Login",
+    "src": "resources/js/Pages/Auth/Login.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx"
+    ]
+  },
+  "resources/js/Pages/Auth/TwoFactor.tsx": {
+    "file": "assets/TwoFactor-DzNi8DGQ.js",
+    "name": "TwoFactor",
+    "src": "resources/js/Pages/Auth/TwoFactor.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx"
+    ]
+  },
+  "resources/js/Pages/Backup/Index.tsx": {
+    "file": "assets/Index-B7hYbYGG.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Backup/Index.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_AppShell-BmhaVPb5.js",
+      "_ConfirmModal-DpHzx75l.js",
+      "_colorRegistry-AuEaL-NC.js"
+    ]
+  },
+  "resources/js/Pages/Colors/Index.tsx": {
+    "file": "assets/Index-gV7RlnRq.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Colors/Index.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_AppShell-BmhaVPb5.js",
+      "_ConfirmModal-DpHzx75l.js",
+      "_contrast-ktDPPnPy.js",
+      "_colorRegistry-AuEaL-NC.js"
+    ]
+  },
+  "resources/js/Pages/Dashboard/Index.tsx": {
+    "file": "assets/Index-B2_TI8M5.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Dashboard/Index.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_AppShell-BmhaVPb5.js",
+      "_contrast-ktDPPnPy.js",
+      "_FilterBar-O9oWM0K-.js",
+      "_colorRegistry-AuEaL-NC.js"
+    ]
+  },
+  "resources/js/Pages/Import/Index.tsx": {
+    "file": "assets/Index-Cvf_MFXl.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Import/Index.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_AppShell-BmhaVPb5.js",
+      "_colorRegistry-AuEaL-NC.js"
+    ]
+  },
+  "resources/js/Pages/Shifts/Database.tsx": {
+    "file": "assets/Database-BABWtv-j.js",
+    "name": "Database",
+    "src": "resources/js/Pages/Shifts/Database.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_AppShell-BmhaVPb5.js",
+      "_FilterBar-O9oWM0K-.js",
+      "_contrast-ktDPPnPy.js",
+      "_colorRegistry-AuEaL-NC.js",
+      "_ConfirmModal-DpHzx75l.js"
+    ]
+  },
+  "resources/js/Pages/Shifts/New.tsx": {
+    "file": "assets/New-DY-8mG5k.js",
+    "name": "New",
+    "src": "resources/js/Pages/Shifts/New.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_AppShell-BmhaVPb5.js",
+      "_contrast-ktDPPnPy.js",
+      "_colorRegistry-AuEaL-NC.js"
+    ]
+  },
+  "resources/js/Pages/Staff/Dashboard.tsx": {
+    "file": "assets/Dashboard-DsZ_GHAV.js",
+    "name": "Dashboard",
+    "src": "resources/js/Pages/Staff/Dashboard.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_StaffShell-DlID7_I1.js",
+      "_contrast-ktDPPnPy.js",
+      "_colorRegistry-AuEaL-NC.js"
+    ]
+  },
+  "resources/js/Pages/Staff/Welcome.tsx": {
+    "file": "assets/Welcome-cSGTbDX0.js",
+    "name": "Welcome",
+    "src": "resources/js/Pages/Staff/Welcome.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_StaffShell-DlID7_I1.js",
+      "_colorRegistry-AuEaL-NC.js"
+    ]
+  },
+  "resources/js/Pages/Users/Index.tsx": {
+    "file": "assets/Index-M5KnsOlZ.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Users/Index.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_AppShell-BmhaVPb5.js",
+      "_ConfirmModal-DpHzx75l.js",
+      "_colorRegistry-AuEaL-NC.js"
+    ]
+  },
+  "resources/js/app.tsx": {
+    "file": "assets/app-CikDVktg.js",
+    "name": "app",
+    "src": "resources/js/app.tsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/Pages/Auth/Login.tsx",
+      "resources/js/Pages/Auth/TwoFactor.tsx",
+      "resources/js/Pages/Backup/Index.tsx",
+      "resources/js/Pages/Colors/Index.tsx",
+      "resources/js/Pages/Dashboard/Index.tsx",
+      "resources/js/Pages/Import/Index.tsx",
+      "resources/js/Pages/Shifts/Database.tsx",
+      "resources/js/Pages/Shifts/New.tsx",
+      "resources/js/Pages/Staff/Dashboard.tsx",
+      "resources/js/Pages/Staff/Welcome.tsx",
+      "resources/js/Pages/Users/Index.tsx"
+    ],
+    "css": [
+      "assets/app-C5NLru45.css"
+    ]
+  }
+}
